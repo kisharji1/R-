@@ -1,0 +1,42 @@
+
+# Experiment 3: Matrix and List Operations
+
+# Create first matrix
+A <- matrix(1:9, nrow=3, ncol=3)
+
+# Create second matrix
+B <- matrix(10:18, nrow=3, ncol=3)
+
+# Display matrices
+print(A)
+print(B)
+
+# Matrix addition
+print(A + B)
+
+# Matrix multiplication
+print(A %*% B)
+
+# Transpose
+print(t(A))
+
+# Create a list
+student <- list(
+  name = "Kavin",
+  age = 20,
+  marks = 90,
+  pass = TRUE
+)
+
+# Display list
+print(student)
+
+# Access list elements
+print(student$name)
+print(student$age)
+print(student$marks)
+print(student$pass)
+
+# Access using index
+print(student[[1]])
+print(student[[2]])
