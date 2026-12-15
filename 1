@@ -1,0 +1,39 @@
+
+# Experiment 1: Type Coercion
+
+# Create variables
+a <- 10
+b <- "Hello"
+c <- TRUE
+
+# Identify data types
+class(a)
+class(b)
+class(c)
+
+# Implicit type coercion
+x <- c(10, 20, 30)
+print(x)
+
+y <- c(10, 20, "Hello")
+print(y)
+class(y)
+
+# Explicit type conversion
+num <- as.numeric("100")
+print(num)
+
+char <- as.character(50)
+print(char)
+
+int <- as.integer(10.75)
+print(int)
+
+logical <- as.logical(1)
+print(logical)
+
+# Check converted data types
+class(num)
+class(char)
+class(int)
+class(logical)
