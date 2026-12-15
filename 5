@@ -1,0 +1,36 @@
+
+# Experiment 5: Data Summary
+
+# Create data frame
+student <- data.frame(
+  Name = c("Arun", "Bala", "Ravi", "Priya", "Kumar"),
+  Marks = c(85, 90, 75, 95, 80),
+  Attendance = c(90, 85, 80, 95, 88)
+)
+
+# Display data frame
+print(student)
+
+# Statistical summary
+print(summary(student))
+
+# Mean
+print(mean(student$Marks))
+
+# Median
+print(median(student$Marks))
+
+# Minimum
+print(min(student$Marks))
+
+# Maximum
+print(max(student$Marks))
+
+# Standard deviation
+print(sd(student$Marks))
+
+# Variance
+print(var(student$Marks))
+
+# Column means
+print(colMeans(student[, c("Marks", "Attendance")]))
