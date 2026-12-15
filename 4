@@ -1,0 +1,34 @@
+
+# Experiment 4: Data Frames and CSV Operations
+
+# Create data frame
+student <- data.frame(
+  RollNo = c(101, 102, 103, 104),
+  Name = c("Arun", "Bala", "Ravi", "Priya"),
+  Age = c(20, 21, 20, 19),
+  Marks = c(85, 90, 78, 95)
+)
+
+# Display data frame
+print(student)
+
+# Save as CSV
+write.csv(student, "student.csv", row.names=FALSE)
+
+# Read CSV file
+data <- read.csv("student.csv")
+
+# Display first six records
+print(head(data))
+
+# Display last six records
+print(tail(data))
+
+# Display structure
+str(data)
+
+# Display dimensions
+dim(data)
+
+# Display column names
+names(data)
