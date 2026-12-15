@@ -1,0 +1,43 @@
+
+# Experiment 6: Statistical Analysis
+
+# Create numerical dataset
+marks <- c(45, 50, 60, 70, 80, 90, 100)
+
+# Display dataset
+print(marks)
+
+# Mean
+print(mean(marks))
+
+# Median
+print(median(marks))
+
+# Mode
+get_mode <- function(x) {
+  unique_values <- unique(x)
+  unique_values[which.max(tabulate(match(x, unique_values)))]
+}
+
+print(get_mode(marks))
+
+# Variance
+print(var(marks))
+
+# Standard deviation
+print(sd(marks))
+
+# Minimum
+print(min(marks))
+
+# Maximum
+print(max(marks))
+
+# Range
+print(range(marks))
+
+# Quantiles
+print(quantile(marks))
+
+# Statistical summary
+print(summary(marks))
